@@ -1,0 +1,295 @@
+--- Tabla de Transición LL(1) Generada ---
+
+{
+  "ClassDecl": {
+    "class": [
+      "class",
+      "ID",
+      "LBRACE",
+      "MemberList",
+      "RBRACE"
+    ]
+  },
+  "Stmt": {
+    "int": [
+      "Type",
+      "ID",
+      "SEMICOLON"
+    ],
+    "void": [
+      "Type",
+      "ID",
+      "SEMICOLON"
+    ],
+    "double": [
+      "Type",
+      "ID",
+      "SEMICOLON"
+    ],
+    "ID": [
+      "ID",
+      "Assign",
+      "SEMICOLON"
+    ],
+    "return": [
+      "return",
+      "ReturnExpr",
+      "SEMICOLON"
+    ]
+  },
+  "ReturnExpr": {
+    "LPAREN": [
+      "Expr"
+    ],
+    "ID": [
+      "Expr"
+    ],
+    "NUMBER": [
+      "Expr"
+    ],
+    "SEMICOLON": null
+  },
+  "MemberRest": {
+    "SEMICOLON": [
+      "SEMICOLON"
+    ],
+    "LPAREN": [
+      "LPAREN",
+      "ParamList",
+      "RPAREN",
+      "Block"
+    ]
+  },
+  "TermP": {
+    "*": [
+      "*",
+      "Factor",
+      "TermP"
+    ],
+    "/": [
+      "/",
+      "Factor",
+      "TermP"
+    ],
+    "-": null,
+    "SEMICOLON": null,
+    "COMMA": null,
+    "+": null,
+    "RPAREN": null
+  },
+  "Prog": {
+    "class": [
+      "ClassDecl"
+    ]
+  },
+  "MemberList": {
+    "int": [
+      "Member",
+      "MemberList"
+    ],
+    "void": [
+      "Member",
+      "MemberList"
+    ],
+    "double": [
+      "Member",
+      "MemberList"
+    ],
+    "RBRACE": null
+  },
+  "Expr": {
+    "LPAREN": [
+      "Term",
+      "ExprP"
+    ],
+    "ID": [
+      "Term",
+      "ExprP"
+    ],
+    "NUMBER": [
+      "Term",
+      "ExprP"
+    ]
+  },
+  "ParamRest": {
+    "COMMA": [
+      "COMMA",
+      "Param",
+      "ParamRest"
+    ],
+    "RPAREN": null
+  },
+  "StmtList": {
+    "double": [
+      "Stmt",
+      "StmtList"
+    ],
+    "int": [
+      "Stmt",
+      "StmtList"
+    ],
+    "void": [
+      "Stmt",
+      "StmtList"
+    ],
+    "ID": [
+      "Stmt",
+      "StmtList"
+    ],
+    "return": [
+      "Stmt",
+      "StmtList"
+    ],
+    "RBRACE": null
+  },
+  "FactorRest": {
+    "LPAREN": [
+      "LPAREN",
+      "ArgList",
+      "RPAREN"
+    ],
+    "*": null,
+    "COMMA": null,
+    "RPAREN": null,
+    "/": null,
+    "-": null,
+    "SEMICOLON": null,
+    "+": null
+  },
+  "Assign": {
+    "ASSIGN": [
+      "ASSIGN",
+      "Expr"
+    ]
+  },
+  "Member": {
+    "int": [
+      "Type",
+      "ID",
+      "MemberRest"
+    ],
+    "void": [
+      "Type",
+      "ID",
+      "MemberRest"
+    ],
+    "double": [
+      "Type",
+      "ID",
+      "MemberRest"
+    ]
+  },
+  "ExprP": {
+    "+": [
+      "+",
+      "Term",
+      "ExprP"
+    ],
+    "-": [
+      "-",
+      "Term",
+      "ExprP"
+    ],
+    "SEMICOLON": null,
+    "COMMA": null,
+    "RPAREN": null
+  },
+  "Factor": {
+    "ID": [
+      "ID",
+      "FactorRest"
+    ],
+    "NUMBER": [
+      "NUMBER"
+    ],
+    "LPAREN": [
+      "LPAREN",
+      "Expr",
+      "RPAREN"
+    ]
+  },
+  "Param": {
+    "int": [
+      "Type",
+      "ID"
+    ],
+    "void": [
+      "Type",
+      "ID"
+    ],
+    "double": [
+      "Type",
+      "ID"
+    ]
+  },
+  "Type": {
+    "int": [
+      "int"
+    ],
+    "double": [
+      "double"
+    ],
+    "void": [
+      "void"
+    ]
+  },
+  "ParamList": {
+    "int": [
+      "Param",
+      "ParamRest"
+    ],
+    "void": [
+      "Param",
+      "ParamRest"
+    ],
+    "double": [
+      "Param",
+      "ParamRest"
+    ],
+    "RPAREN": null
+  },
+  "ArgRest": {
+    "COMMA": [
+      "COMMA",
+      "Expr",
+      "ArgRest"
+    ],
+    "RPAREN": null
+  },
+  "Block": {
+    "LBRACE": [
+      "LBRACE",
+      "StmtList",
+      "RBRACE"
+    ]
+  },
+  "Term": {
+    "LPAREN": [
+      "Factor",
+      "TermP"
+    ],
+    "ID": [
+      "Factor",
+      "TermP"
+    ],
+    "NUMBER": [
+      "Factor",
+      "TermP"
+    ]
+  },
+  "ArgList": {
+    "LPAREN": [
+      "Expr",
+      "ArgRest"
+    ],
+    "ID": [
+      "Expr",
+      "ArgRest"
+    ],
+    "NUMBER": [
+      "Expr",
+      "ArgRest"
+    ],
+    "RPAREN": null
+  }
+}

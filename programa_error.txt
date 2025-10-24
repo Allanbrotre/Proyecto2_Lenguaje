@@ -1,0 +1,19 @@
+// Archivo: programa_error.txt
+// Contiene múltiples errores léxicos y sintácticos.
+
+class ErrorDemo {
+ 
+ int x;
+ int y // <-- ERROR SINTÁCTICO: Falta punto y coma (;)
+ 
+ void main( { // <-- ERROR SINTÁCTICO: Paréntesis '(' inesperado
+  
+  x = 10 + 5 # 2; // <-- ERROR LÉXICO: Caracter ilegal '#'
+  
+  y = (x + 2; // <-- ERROR SINTÁCTICO: Falta paréntesis de cierre ')'
+  
+  return y
+  
+ } // <-- ERROR SINTÁCTICO: Falta ';' en la sentencia 'return'
+ 
+ // ERROR SINTÁCTICO: Falta la llave de cierre '}' para la clase

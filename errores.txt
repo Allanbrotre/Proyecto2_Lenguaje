@@ -1,0 +1,7 @@
+--- Errores Léxicos Detectados ---
+
+
+--- Errores Sintácticos Detectados ---
+Error Sintáctico: Inesperado 'double' (KEYWORD). No hay regla para 'MemberList'. [Línea: 2, Col: 2]
+Error Sintáctico: Inesperado 'x'. Pila: RBRACE [Línea: 2, Col: 9]
+Error Sintáctico: Inesperado ';'. Pila: EOF [Línea: 2, Col: 10]
